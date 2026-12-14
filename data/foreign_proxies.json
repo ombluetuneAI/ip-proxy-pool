@@ -7,9 +7,21 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.124,
+    "latency": 0.126,
     "source": "monosans-http",
     "verified_at": "2026-11-17T02:46:48+00:00"
+  },
+  {
+    "ip": "34.43.46.91",
+    "port": 80,
+    "protocol": "http",
+    "endpoint": "34.43.46.91:80",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.288,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
     "ip": "20.235.56.94",
@@ -19,9 +31,21 @@
     "country": "IN",
     "region": null,
     "city": null,
-    "latency": 1.465,
+    "latency": 1.147,
     "source": "monosans-http",
     "verified_at": "2026-11-26T18:20:53+00:00"
+  },
+  {
+    "ip": "176.111.37.5",
+    "port": 39811,
+    "protocol": "http",
+    "endpoint": "176.111.37.5:39811",
+    "country": "HK",
+    "region": null,
+    "city": null,
+    "latency": 0.606,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
     "ip": "43.99.60.244",
@@ -36,126 +60,6 @@
     "verified_at": "2026-09-04T15:48:52+00:00"
   },
   {
-    "ip": "176.111.37.5",
-    "port": 39811,
-    "protocol": "http",
-    "endpoint": "176.111.37.5:39811",
-    "country": "HK",
-    "region": null,
-    "city": null,
-    "latency": 1.707,
-    "source": "monosans-http",
-    "verified_at": "2026-08-23T12:37:46+00:00"
-  },
-  {
-    "ip": "103.31.232.179",
-    "port": 1080,
-    "protocol": "http",
-    "endpoint": "103.31.232.179:1080",
-    "country": "ID",
-    "region": null,
-    "city": null,
-    "latency": 3.845,
-    "source": "monosans-http",
-    "verified_at": "2026-11-14T17:41:18+00:00"
-  },
-  {
-    "ip": "177.93.33.55",
-    "port": 999,
-    "protocol": "http",
-    "endpoint": "177.93.33.55:999",
-    "country": "CO",
-    "region": null,
-    "city": null,
-    "latency": 2.671,
-    "source": "monosans-http",
-    "verified_at": "2026-08-24T01:13:10+00:00"
-  },
-  {
-    "ip": "52.56.143.248",
-    "port": 3128,
-    "protocol": "http",
-    "endpoint": "52.56.143.248:3128",
-    "country": "GB",
-    "region": null,
-    "city": null,
-    "latency": 0.442,
-    "source": "thespeedx-http",
-    "verified_at": "2026-11-17T02:46:48+00:00"
-  },
-  {
-    "ip": "161.35.70.249",
-    "port": 80,
-    "protocol": "http",
-    "endpoint": "161.35.70.249:80",
-    "country": "DE",
-    "region": null,
-    "city": null,
-    "latency": 0.465,
-    "source": "thespeedx-http",
-    "verified_at": "2026-08-24T08:46:23+00:00"
-  },
-  {
-    "ip": "34.43.46.91",
-    "port": 80,
-    "protocol": "http",
-    "endpoint": "34.43.46.91:80",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 2.037,
-    "source": "thespeedx-http",
-    "verified_at": "2026-08-23T12:37:46+00:00"
-  },
-  {
-    "ip": "128.199.202.122",
-    "port": 8080,
-    "protocol": "http",
-    "endpoint": "128.199.202.122:8080",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 0.99,
-    "source": "thespeedx-http",
-    "verified_at": "2026-08-23T12:37:46+00:00"
-  },
-  {
-    "ip": "18.217.248.118",
-    "port": 8158,
-    "protocol": "http",
-    "endpoint": "18.217.248.118:8158",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.115,
-    "source": "thespeedx-http",
-    "verified_at": "2026-11-14T17:41:18+00:00"
-  },
-  {
-    "ip": "43.198.78.37",
-    "port": 3400,
-    "protocol": "http",
-    "endpoint": "43.198.78.37:3400",
-    "country": "HK",
-    "region": null,
-    "city": null,
-    "latency": 1.019,
-    "source": "thespeedx-http",
-    "verified_at": "2026-11-25T23:59:31+00:00"
-  },
-  {
-    "ip": "103.88.234.239",
-    "port": 40011,
-    "protocol": "http",
-    "endpoint": "103.88.234.239:40011",
-    "country": "MX",
-    "region": null,
-    "city": null,
-    "latency": 0.529,
-    "source": "thespeedx-http",
-    "verified_at": "2026-09-17T22:40:59+00:00"
-  },
-  {
     "ip": "45.194.3.132",
     "port": 8080,
     "protocol": "http",
@@ -163,9 +67,117 @@
     "country": "IN",
     "region": null,
     "city": null,
-    "latency": 1.217,
-    "source": "thespeedx-http",
+    "latency": 0.995,
+    "source": "monosans-http",
     "verified_at": "2026-09-24T03:19:42+00:00"
+  },
+  {
+    "ip": "43.156.236.238",
+    "port": 80,
+    "protocol": "http",
+    "endpoint": "43.156.236.238:80",
+    "country": "SG",
+    "region": null,
+    "city": null,
+    "latency": 1.19,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "129.226.206.61",
+    "port": 80,
+    "protocol": "http",
+    "endpoint": "129.226.206.61:80",
+    "country": "SG",
+    "region": null,
+    "city": null,
+    "latency": 1.18,
+    "source": "monosans-http",
+    "verified_at": "2026-08-24T01:13:10+00:00"
+  },
+  {
+    "ip": "187.172.50.220",
+    "port": 999,
+    "protocol": "http",
+    "endpoint": "187.172.50.220:999",
+    "country": "MX",
+    "region": null,
+    "city": null,
+    "latency": 3.786,
+    "source": "monosans-http",
+    "verified_at": "2026-12-10T19:15:05+00:00"
+  },
+  {
+    "ip": "103.130.61.61",
+    "port": 8081,
+    "protocol": "http",
+    "endpoint": "103.130.61.61:8081",
+    "country": "ID",
+    "region": null,
+    "city": null,
+    "latency": 1.186,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "200.59.191.27",
+    "port": 999,
+    "protocol": "http",
+    "endpoint": "200.59.191.27:999",
+    "country": "VE",
+    "region": null,
+    "city": null,
+    "latency": 4.178,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "43.155.62.157",
+    "port": 443,
+    "protocol": "http",
+    "endpoint": "43.155.62.157:443",
+    "country": "HK",
+    "region": null,
+    "city": null,
+    "latency": 3.096,
+    "source": "monosans-http",
+    "verified_at": "2026-09-28T10:37:06+00:00"
+  },
+  {
+    "ip": "103.176.97.62",
+    "port": 8082,
+    "protocol": "http",
+    "endpoint": "103.176.97.62:8082",
+    "country": "ID",
+    "region": null,
+    "city": null,
+    "latency": 4.044,
+    "source": "monosans-http",
+    "verified_at": "2026-09-20T09:05:33+00:00"
+  },
+  {
+    "ip": "185.238.238.49",
+    "port": 58080,
+    "protocol": "http",
+    "endpoint": "185.238.238.49:58080",
+    "country": "PL",
+    "region": null,
+    "city": null,
+    "latency": 2.589,
+    "source": "monosans-http",
+    "verified_at": "2026-08-24T04:42:47+00:00"
+  },
+  {
+    "ip": "131.221.42.249",
+    "port": 4040,
+    "protocol": "http",
+    "endpoint": "131.221.42.249:4040",
+    "country": "CO",
+    "region": null,
+    "city": null,
+    "latency": 2.938,
+    "source": "monosans-http",
+    "verified_at": "2026-11-19T22:54:39+00:00"
   },
   {
     "ip": "198.199.86.11",
@@ -175,21 +187,57 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.141,
+    "latency": 0.143,
     "source": "thespeedx-http",
     "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
-    "ip": "209.97.150.167",
-    "port": 3128,
+    "ip": "165.154.162.73",
+    "port": 8888,
     "protocol": "http",
-    "endpoint": "209.97.150.167:3128",
+    "endpoint": "165.154.162.73:8888",
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.137,
+    "latency": 0.332,
     "source": "thespeedx-http",
     "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "34.105.252.3",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "34.105.252.3:3128",
+    "country": "GB",
+    "region": null,
+    "city": null,
+    "latency": 0.465,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-09T20:33:47+00:00"
+  },
+  {
+    "ip": "54.39.158.138",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "54.39.158.138:3128",
+    "country": "CA",
+    "region": null,
+    "city": null,
+    "latency": 0.284,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-08T09:56:34+00:00"
+  },
+  {
+    "ip": "159.195.246.123",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "159.195.246.123:3128",
+    "country": "AT",
+    "region": null,
+    "city": null,
+    "latency": 1.166,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-12T23:42:44+00:00"
   },
   {
     "ip": "138.68.60.8",
@@ -199,57 +247,393 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.359,
+    "latency": 0.354,
     "source": "thespeedx-http",
     "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
-    "ip": "177.107.30.198",
-    "port": 61804,
+    "ip": "198.199.86.11",
+    "port": 8080,
     "protocol": "http",
-    "endpoint": "177.107.30.198:61804",
-    "country": "BR",
+    "endpoint": "198.199.86.11:8080",
+    "country": "US",
     "region": null,
     "city": null,
-    "latency": 3.744,
+    "latency": 0.149,
     "source": "thespeedx-http",
-    "verified_at": "2026-08-26T01:14:11+00:00"
+    "verified_at": "2026-08-31T03:53:13+00:00"
   },
   {
-    "ip": "18.231.214.206",
-    "port": 40536,
+    "ip": "1.4.141.40",
+    "port": 80,
     "protocol": "http",
-    "endpoint": "18.231.214.206:40536",
-    "country": "BR",
+    "endpoint": "1.4.141.40:80",
+    "country": "TH",
     "region": null,
     "city": null,
-    "latency": 1.49,
+    "latency": 3.518,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-16T22:33:40+00:00"
+  },
+  {
+    "ip": "165.227.21.81",
+    "port": 10000,
+    "protocol": "http",
+    "endpoint": "165.227.21.81:10000",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.415,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-13T11:50:23+00:00"
+  },
+  {
+    "ip": "153.72.68.0",
+    "port": 8081,
+    "protocol": "http",
+    "endpoint": "153.72.68.0:8081",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 1.271,
+    "source": "thespeedx-http",
+    "verified_at": "2026-08-24T16:36:02+00:00"
+  },
+  {
+    "ip": "90.156.160.234",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "90.156.160.234:3128",
+    "country": "UZ",
+    "region": null,
+    "city": null,
+    "latency": 1.391,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-06T11:01:48+00:00"
+  },
+  {
+    "ip": "18.144.86.139",
+    "port": 23407,
+    "protocol": "http",
+    "endpoint": "18.144.86.139:23407",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.313,
+    "source": "thespeedx-http",
+    "verified_at": "2026-08-31T23:38:05+00:00"
+  },
+  {
+    "ip": "45.43.60.220",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "45.43.60.220:8080",
+    "country": "JP",
+    "region": null,
+    "city": null,
+    "latency": 2.081,
+    "source": "thespeedx-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "145.220.227.67",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "145.220.227.67:8080",
+    "country": "NL",
+    "region": null,
+    "city": null,
+    "latency": 0.354,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-16T16:08:55+00:00"
+  },
+  {
+    "ip": "52.56.143.248",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "52.56.143.248:3128",
+    "country": "GB",
+    "region": null,
+    "city": null,
+    "latency": 0.438,
+    "source": "thespeedx-http",
+    "verified_at": "2026-11-17T02:46:48+00:00"
+  },
+  {
+    "ip": "128.199.202.122",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "128.199.202.122:8080",
+    "country": "SG",
+    "region": null,
+    "city": null,
+    "latency": 0.969,
+    "source": "thespeedx-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "93.188.80.28",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "93.188.80.28:3128",
+    "country": "UZ",
+    "region": null,
+    "city": null,
+    "latency": 2.841,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-02T13:35:05+00:00"
+  },
+  {
+    "ip": "46.232.249.209",
+    "port": 40001,
+    "protocol": "http",
+    "endpoint": "46.232.249.209:40001",
+    "country": "DE",
+    "region": null,
+    "city": null,
+    "latency": 2.257,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-19T23:19:38+00:00"
+  },
+  {
+    "ip": "173.212.207.102",
+    "port": 1214,
+    "protocol": "http",
+    "endpoint": "173.212.207.102:1214",
+    "country": "FR",
+    "region": null,
+    "city": null,
+    "latency": 3.333,
+    "source": "thespeedx-http",
+    "verified_at": "2026-11-24T19:21:04+00:00"
+  },
+  {
+    "ip": "209.97.150.167",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "209.97.150.167:3128",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.174,
+    "source": "thespeedx-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "51.17.99.116",
+    "port": 8049,
+    "protocol": "http",
+    "endpoint": "51.17.99.116:8049",
+    "country": "IL",
+    "region": null,
+    "city": null,
+    "latency": 0.713,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-12T05:10:56+00:00"
+  },
+  {
+    "ip": "16.28.101.55",
+    "port": 28272,
+    "protocol": "http",
+    "endpoint": "16.28.101.55:28272",
+    "country": "ZA",
+    "region": null,
+    "city": null,
+    "latency": 1.055,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-08T23:09:22+00:00"
+  },
+  {
+    "ip": "16.51.5.77",
+    "port": 25401,
+    "protocol": "http",
+    "endpoint": "16.51.5.77:25401",
+    "country": "AU",
+    "region": null,
+    "city": null,
+    "latency": 1.064,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
   },
   {
-    "ip": "40.177.104.199",
-    "port": 19000,
+    "ip": "35.43.246.3",
+    "port": 34864,
     "protocol": "http",
-    "endpoint": "40.177.104.199:19000",
-    "country": "CA",
+    "endpoint": "35.43.246.3:34864",
+    "country": "ES",
     "region": null,
     "city": null,
-    "latency": 0.264,
+    "latency": 1.447,
     "source": "stormsia-http",
-    "verified_at": "2026-12-10T02:27:54+00:00"
+    "verified_at": "2026-12-12T05:10:56+00:00"
   },
   {
-    "ip": "40.177.104.199",
-    "port": 8888,
+    "ip": "3.21.156.147",
+    "port": 9968,
     "protocol": "http",
-    "endpoint": "40.177.104.199:8888",
-    "country": "CA",
+    "endpoint": "3.21.156.147:9968",
+    "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.262,
+    "latency": 0.775,
     "source": "stormsia-http",
-    "verified_at": "2026-12-10T02:27:54+00:00"
+    "verified_at": "2026-11-15T20:50:08+00:00"
+  },
+  {
+    "ip": "15.152.38.117",
+    "port": 12984,
+    "protocol": "http",
+    "endpoint": "15.152.38.117:12984",
+    "country": "JP",
+    "region": null,
+    "city": null,
+    "latency": 2.983,
+    "source": "stormsia-http",
+    "verified_at": "2026-08-30T22:25:08+00:00"
+  },
+  {
+    "ip": "192.111.137.35",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "192.111.137.35:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.569,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "98.170.57.241",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "98.170.57.241:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.902,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "184.178.172.28",
+    "port": 15294,
+    "protocol": "socks5",
+    "endpoint": "184.178.172.28:15294",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 1.643,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "199.229.254.129",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "199.229.254.129:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.562,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "98.178.72.30",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "98.178.72.30:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.886,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "184.170.248.5",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "184.170.248.5:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.588,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "199.102.107.145",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "199.102.107.145:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.559,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "184.181.217.206",
+    "port": 4145,
+    "protocol": "socks5",
+    "endpoint": "184.181.217.206:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 1.661,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "192.252.211.197",
+    "port": 14921,
+    "protocol": "socks5",
+    "endpoint": "192.252.211.197:14921",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.571,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "184.178.172.5",
+    "port": 15303,
+    "protocol": "socks5",
+    "endpoint": "184.178.172.5:15303",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 2.294,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "74.119.147.209",
+    "port": 4145,
+    "protocol": "socks4",
+    "endpoint": "74.119.147.209:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 0.521,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
+    "ip": "68.1.210.189",
+    "port": 4145,
+    "protocol": "socks4",
+    "endpoint": "68.1.210.189:4145",
+    "country": "US",
+    "region": null,
+    "city": null,
+    "latency": 2.03,
+    "source": "geonode",
+    "verified_at": ""
   },
   {
     "ip": "51.17.99.116",
@@ -259,7 +643,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.679,
+    "latency": 0.709,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T02:27:54+00:00"
   },
@@ -271,21 +655,9 @@
     "country": "AU",
     "region": null,
     "city": null,
-    "latency": 1.059,
+    "latency": 1.064,
     "source": "stormsia-http",
     "verified_at": "2026-12-09T09:51:35+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 2360,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:2360",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.204,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
   },
   {
     "ip": "47.129.130.0",
@@ -295,7 +667,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 1.183,
+    "latency": 4.185,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
   },
@@ -307,7 +679,7 @@
     "country": "ID",
     "region": null,
     "city": null,
-    "latency": 1.189,
+    "latency": 2.95,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
   },
@@ -319,45 +691,9 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.012,
+    "latency": 1.136,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T05:10:56+00:00"
-  },
-  {
-    "ip": "108.137.124.195",
-    "port": 5853,
-    "protocol": "http",
-    "endpoint": "108.137.124.195:5853",
-    "country": "ID",
-    "region": null,
-    "city": null,
-    "latency": 1.173,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "108.137.124.195",
-    "port": 12388,
-    "protocol": "http",
-    "endpoint": "108.137.124.195:12388",
-    "country": "ID",
-    "region": null,
-    "city": null,
-    "latency": 1.181,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "52.195.147.51",
-    "port": 4443,
-    "protocol": "http",
-    "endpoint": "52.195.147.51:4443",
-    "country": "JP",
-    "region": null,
-    "city": null,
-    "latency": 0.772,
-    "source": "stormsia-http",
-    "verified_at": "2026-09-22T03:29:12+00:00"
   },
   {
     "ip": "15.152.38.117",
@@ -367,7 +703,7 @@
     "country": "JP",
     "region": null,
     "city": null,
-    "latency": 0.811,
+    "latency": 1.336,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
   },
@@ -379,21 +715,9 @@
     "country": "ID",
     "region": null,
     "city": null,
-    "latency": 1.173,
+    "latency": 1.197,
     "source": "stormsia-http",
     "verified_at": "2026-08-30T22:25:08+00:00"
-  },
-  {
-    "ip": "47.129.105.10",
-    "port": 46316,
-    "protocol": "http",
-    "endpoint": "47.129.105.10:46316",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.099,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-10T02:27:54+00:00"
   },
   {
     "ip": "51.17.99.116",
@@ -403,7 +727,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.696,
+    "latency": 0.726,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T05:10:56+00:00"
   },
@@ -415,21 +739,9 @@
     "country": "AU",
     "region": null,
     "city": null,
-    "latency": 1.061,
+    "latency": 1.068,
     "source": "stormsia-http",
     "verified_at": "2026-12-09T09:51:35+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 51664,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:51664",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.188,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
   },
   {
     "ip": "18.166.56.240",
@@ -439,33 +751,9 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.054,
+    "latency": 1.035,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T19:15:05+00:00"
-  },
-  {
-    "ip": "47.129.105.10",
-    "port": 26428,
-    "protocol": "http",
-    "endpoint": "47.129.105.10:26428",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.097,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-11T09:58:49+00:00"
-  },
-  {
-    "ip": "108.137.124.195",
-    "port": 10808,
-    "protocol": "http",
-    "endpoint": "108.137.124.195:10808",
-    "country": "ID",
-    "region": null,
-    "city": null,
-    "latency": 1.175,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
   },
   {
     "ip": "18.166.56.240",
@@ -475,33 +763,9 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.058,
+    "latency": 1.025,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T19:15:05+00:00"
-  },
-  {
-    "ip": "78.14.19.3",
-    "port": 21186,
-    "protocol": "http",
-    "endpoint": "78.14.19.3:21186",
-    "country": "MX",
-    "region": null,
-    "city": null,
-    "latency": 0.329,
-    "source": "stormsia-http",
-    "verified_at": "2026-09-18T03:21:51+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 20768,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:20768",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.127,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-01T14:28:25+00:00"
   },
   {
     "ip": "51.85.44.162",
@@ -511,7 +775,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.675,
+    "latency": 0.764,
     "source": "stormsia-http",
     "verified_at": "2026-12-06T12:54:10+00:00"
   },
@@ -523,33 +787,9 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.703,
+    "latency": 0.715,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T05:10:56+00:00"
-  },
-  {
-    "ip": "15.152.38.117",
-    "port": 12984,
-    "protocol": "http",
-    "endpoint": "15.152.38.117:12984",
-    "country": "JP",
-    "region": null,
-    "city": null,
-    "latency": 0.814,
-    "source": "stormsia-http",
-    "verified_at": "2026-08-30T22:25:08+00:00"
-  },
-  {
-    "ip": "34.220.80.147",
-    "port": 11634,
-    "protocol": "http",
-    "endpoint": "34.220.80.147:11634",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 2.046,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-04T20:21:28+00:00"
   },
   {
     "ip": "18.166.56.240",
@@ -559,21 +799,9 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.229,
+    "latency": 2.336,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T05:10:56+00:00"
-  },
-  {
-    "ip": "103.102.14.48",
-    "port": 1111,
-    "protocol": "http",
-    "endpoint": "103.102.14.48:1111",
-    "country": "ID",
-    "region": null,
-    "city": null,
-    "latency": 4.655,
-    "source": "geonode",
-    "verified_at": "2026-09-16T03:30:34+00:00"
   },
   {
     "ip": "192.252.216.86",
@@ -583,7 +811,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.569,
+    "latency": 0.58,
     "source": "geonode",
     "verified_at": ""
   },
@@ -595,7 +823,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.001,
+    "latency": 1.01,
     "source": "monosans-http",
     "verified_at": "2026-08-23T12:37:46+00:00"
   },
@@ -607,7 +835,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.129,
+    "latency": 0.117,
     "source": "monosans-http",
     "verified_at": "2026-11-16T17:58:00+00:00"
   },
@@ -619,7 +847,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.662,
+    "latency": 0.717,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T02:27:54+00:00"
   },
@@ -631,7 +859,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.116,
+    "latency": 0.125,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T02:27:54+00:00"
   },
@@ -643,7 +871,7 @@
     "country": "ID",
     "region": null,
     "city": null,
-    "latency": 1.184,
+    "latency": 1.172,
     "source": "stormsia-http",
     "verified_at": "2026-09-03T03:07:16+00:00"
   },
@@ -655,7 +883,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.552,
+    "latency": 0.554,
     "source": "geonode",
     "verified_at": ""
   },
@@ -667,7 +895,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.538,
+    "latency": 0.57,
     "source": "geonode",
     "verified_at": ""
   },
@@ -679,7 +907,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.584,
+    "latency": 0.573,
     "source": "geonode",
     "verified_at": ""
   },
@@ -691,7 +919,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.574,
+    "latency": 0.584,
     "source": "geonode",
     "verified_at": ""
   },
@@ -703,7 +931,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.569,
+    "latency": 0.546,
     "source": "geonode",
     "verified_at": ""
   },
@@ -715,7 +943,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.514,
+    "latency": 0.535,
     "source": "geonode",
     "verified_at": ""
   },
@@ -727,7 +955,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.313,
+    "latency": 1.268,
     "source": "geonode",
     "verified_at": ""
   },
@@ -739,7 +967,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.581,
+    "latency": 0.608,
     "source": "geonode",
     "verified_at": ""
   },
@@ -751,7 +979,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.552,
+    "latency": 0.569,
     "source": "geonode",
     "verified_at": ""
   },
@@ -763,7 +991,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.131,
+    "latency": 0.12,
     "source": "monosans-http",
     "verified_at": "2026-12-10T02:27:54+00:00"
   },
@@ -775,7 +1003,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.138,
+    "latency": 1.226,
     "source": "stormsia-http",
     "verified_at": "2026-12-10T02:27:54+00:00"
   },
@@ -787,7 +1015,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.677,
+    "latency": 0.738,
     "source": "stormsia-http",
     "verified_at": "2026-10-13T23:36:27+00:00"
   },
@@ -799,7 +1027,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 3.111,
+    "latency": 0.827,
     "source": "geonode",
     "verified_at": ""
   },
@@ -811,7 +1039,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.329,
+    "latency": 0.875,
     "source": "geonode",
     "verified_at": ""
   },
@@ -823,7 +1051,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.591,
+    "latency": 0.584,
     "source": "geonode",
     "verified_at": ""
   },
@@ -835,7 +1063,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 2.238,
+    "latency": 0.79,
     "source": "geonode",
     "verified_at": ""
   },
@@ -847,7 +1075,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.571,
+    "latency": 0.593,
     "source": "geonode",
     "verified_at": ""
   },
@@ -859,7 +1087,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.967,
+    "latency": 0.891,
     "source": "geonode",
     "verified_at": ""
   },
@@ -883,7 +1111,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 3.553,
+    "latency": 0.851,
     "source": "geonode",
     "verified_at": ""
   },
@@ -895,7 +1123,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.535,
+    "latency": 0.548,
     "source": "geonode",
     "verified_at": ""
   },
@@ -907,7 +1135,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.552,
+    "latency": 0.563,
     "source": "geonode",
     "verified_at": ""
   },
@@ -919,7 +1147,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 2.618,
+    "latency": 0.867,
     "source": "geonode",
     "verified_at": ""
   },
@@ -931,7 +1159,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.804,
+    "latency": 1.745,
     "source": "geonode",
     "verified_at": ""
   },
@@ -943,7 +1171,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.26,
+    "latency": 0.862,
     "source": "geonode",
     "verified_at": ""
   },
@@ -955,7 +1183,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.294,
+    "latency": 0.855,
     "source": "geonode",
     "verified_at": ""
   },
@@ -967,7 +1195,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.533,
+    "latency": 0.554,
     "source": "geonode",
     "verified_at": ""
   },
@@ -979,7 +1207,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.589,
+    "latency": 0.572,
     "source": "geonode",
     "verified_at": ""
   },
@@ -991,7 +1219,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.365,
+    "latency": 0.967,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1003,7 +1231,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.543,
+    "latency": 0.567,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1015,7 +1243,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.516,
+    "latency": 0.526,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1027,7 +1255,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.079,
+    "latency": 0.829,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1039,7 +1267,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.558,
+    "latency": 0.865,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1051,7 +1279,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.581,
+    "latency": 0.58,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1063,7 +1291,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 3.508,
+    "latency": 0.695,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1075,7 +1303,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.584,
+    "latency": 0.569,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1087,7 +1315,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.676,
+    "latency": 0.774,
     "source": "stormsia-http",
     "verified_at": "2026-12-01T14:28:25+00:00"
   },
@@ -1099,7 +1327,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.578,
+    "latency": 0.852,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1111,7 +1339,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.496,
+    "latency": 1.574,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1123,19 +1351,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.569,
-    "source": "geonode",
-    "verified_at": ""
-  },
-  {
-    "ip": "68.1.210.189",
-    "port": 4145,
-    "protocol": "socks4",
-    "endpoint": "68.1.210.189:4145",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 2.971,
+    "latency": 0.577,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1147,31 +1363,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.836,
-    "source": "geonode",
-    "verified_at": ""
-  },
-  {
-    "ip": "153.72.68.0",
-    "port": 8081,
-    "protocol": "http",
-    "endpoint": "153.72.68.0:8081",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.865,
-    "source": "geonode",
-    "verified_at": "2026-08-24T16:36:02+00:00"
-  },
-  {
-    "ip": "184.178.172.5",
-    "port": 15303,
-    "protocol": "socks5",
-    "endpoint": "184.178.172.5:15303",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 2.018,
+    "latency": 0.986,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1183,7 +1375,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.749,
+    "latency": 0.827,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1195,7 +1387,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.572,
+    "latency": 0.587,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1207,7 +1399,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.544,
+    "latency": 0.605,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1219,7 +1411,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.546,
+    "latency": 0.587,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1231,7 +1423,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.106,
+    "latency": 1.023,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1243,7 +1435,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.527,
+    "latency": 0.795,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1255,7 +1447,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.987,
+    "latency": 0.867,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1267,7 +1459,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 2.83,
+    "latency": 0.752,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1279,7 +1471,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 3.935,
+    "latency": 0.905,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1291,7 +1483,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.575,
+    "latency": 0.593,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1303,7 +1495,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.511,
+    "latency": 0.874,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1315,19 +1507,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.379,
-    "source": "geonode",
-    "verified_at": ""
-  },
-  {
-    "ip": "199.229.254.129",
-    "port": 4145,
-    "protocol": "socks5",
-    "endpoint": "199.229.254.129:4145",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.571,
+    "latency": 0.966,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1339,7 +1519,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.575,
+    "latency": 0.607,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1351,7 +1531,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.586,
+    "latency": 0.852,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1363,7 +1543,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.543,
+    "latency": 0.55,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1375,7 +1555,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.54,
+    "latency": 0.547,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1387,19 +1567,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.04,
-    "source": "geonode",
-    "verified_at": ""
-  },
-  {
-    "ip": "74.119.147.209",
-    "port": 4145,
-    "protocol": "socks4",
-    "endpoint": "74.119.147.209:4145",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.6,
+    "latency": 0.762,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1411,7 +1579,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.57,
+    "latency": 0.584,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1423,7 +1591,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.567,
+    "latency": 0.566,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1435,7 +1603,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.423,
+    "latency": 0.755,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1459,7 +1627,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.577,
+    "latency": 0.785,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1471,7 +1639,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.543,
+    "latency": 0.568,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1483,7 +1651,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.547,
+    "latency": 0.555,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1495,7 +1663,7 @@
     "country": "CA",
     "region": null,
     "city": null,
-    "latency": 0.581,
+    "latency": 0.576,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1507,19 +1675,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.566,
-    "source": "geonode",
-    "verified_at": ""
-  },
-  {
-    "ip": "192.252.211.197",
-    "port": 14921,
-    "protocol": "socks5",
-    "endpoint": "192.252.211.197:14921",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.571,
+    "latency": 0.579,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1531,7 +1687,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 1.607,
+    "latency": 0.717,
     "source": "geonode",
     "verified_at": ""
   },
@@ -1543,7 +1699,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.106,
+    "latency": 0.147,
     "source": "thespeedx-http",
     "verified_at": "2026-11-23T19:52:26+00:00"
   },
@@ -1555,7 +1711,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.154,
+    "latency": 1.188,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1567,7 +1723,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.17,
+    "latency": 1.173,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1579,7 +1735,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.22,
+    "latency": 1.187,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1591,7 +1747,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.187,
+    "latency": 1.191,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1603,7 +1759,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.207,
+    "latency": 1.173,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1615,7 +1771,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.186,
+    "latency": 1.181,
     "source": "stormsia-http",
     "verified_at": "2026-10-28T04:11:00+00:00"
   },
@@ -1627,7 +1783,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.176,
+    "latency": 1.225,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1639,7 +1795,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.135,
+    "latency": 1.163,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1651,7 +1807,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.156,
+    "latency": 1.155,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1663,7 +1819,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.161,
+    "latency": 1.187,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1675,7 +1831,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.174,
+    "latency": 1.208,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1687,7 +1843,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.157,
+    "latency": 1.208,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1699,7 +1855,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.163,
+    "latency": 1.193,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1711,7 +1867,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.146,
+    "latency": 1.248,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1723,7 +1879,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.152,
+    "latency": 1.172,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1735,7 +1891,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.173,
+    "latency": 1.197,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1747,7 +1903,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.136,
+    "latency": 1.158,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1759,7 +1915,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.144,
+    "latency": 1.179,
     "source": "stormsia-http",
     "verified_at": "2026-10-28T04:11:00+00:00"
   },
@@ -1771,7 +1927,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.143,
+    "latency": 1.173,
     "source": "stormsia-http",
     "verified_at": "2026-10-28T04:11:00+00:00"
   },
@@ -1783,7 +1939,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.166,
+    "latency": 1.197,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1795,7 +1951,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.149,
+    "latency": 1.202,
     "source": "stormsia-http",
     "verified_at": "2026-11-02T04:38:13+00:00"
   },
@@ -1807,7 +1963,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.174,
+    "latency": 1.17,
     "source": "stormsia-http",
     "verified_at": "2026-10-28T04:11:00+00:00"
   },
@@ -1819,7 +1975,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.153,
+    "latency": 1.157,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1831,7 +1987,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.171,
+    "latency": 1.186,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1843,7 +1999,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.185,
+    "latency": 1.206,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1855,7 +2011,7 @@
     "country": "CH",
     "region": null,
     "city": null,
-    "latency": 1.187,
+    "latency": 1.216,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1867,7 +2023,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.741,
+    "latency": 0.693,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1879,7 +2035,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.656,
+    "latency": 0.658,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1891,7 +2047,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.69,
+    "latency": 0.695,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1903,7 +2059,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.693,
+    "latency": 0.698,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1915,7 +2071,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.695,
+    "latency": 0.694,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1927,7 +2083,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.697,
+    "latency": 0.692,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1939,7 +2095,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.694,
+    "latency": 0.709,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1951,7 +2107,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.755,
+    "latency": 0.7,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1963,7 +2119,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.224,
+    "latency": 2.255,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1975,7 +2131,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.496,
+    "latency": 2.517,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1987,7 +2143,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.473,
+    "latency": 2.51,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -1999,7 +2155,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.487,
+    "latency": 2.511,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2011,7 +2167,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.472,
+    "latency": 2.502,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2023,7 +2179,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.484,
+    "latency": 2.475,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2035,7 +2191,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.45,
+    "latency": 2.498,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2047,7 +2203,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.503,
+    "latency": 2.491,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2059,7 +2215,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.484,
+    "latency": 2.499,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2071,7 +2227,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.52,
+    "latency": 2.51,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2083,7 +2239,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.226,
+    "latency": 2.259,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2095,7 +2251,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.477,
+    "latency": 2.523,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2107,7 +2263,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.495,
+    "latency": 2.56,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2119,7 +2275,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.512,
+    "latency": 2.501,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2131,7 +2287,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.218,
+    "latency": 2.257,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2143,7 +2299,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.494,
+    "latency": 2.522,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2155,7 +2311,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.483,
+    "latency": 2.506,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2167,7 +2323,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.485,
+    "latency": 2.523,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2179,7 +2335,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.493,
+    "latency": 2.502,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2191,7 +2347,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.242,
+    "latency": 2.247,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2203,7 +2359,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.52,
+    "latency": 2.546,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2227,7 +2383,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.511,
+    "latency": 2.512,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2239,7 +2395,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.482,
+    "latency": 2.525,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2251,7 +2407,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.492,
+    "latency": 2.516,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2263,7 +2419,7 @@
     "country": "SG",
     "region": null,
     "city": null,
-    "latency": 2.515,
+    "latency": 2.49,
     "source": "monosans-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2275,7 +2431,7 @@
     "country": "US",
     "region": null,
     "city": null,
-    "latency": 0.757,
+    "latency": 0.706,
     "source": "stormsia-http",
     "verified_at": "2026-11-18T06:01:52+00:00"
   },
@@ -2287,7 +2443,7 @@
     "country": "ZA",
     "region": null,
     "city": null,
-    "latency": 2.551,
+    "latency": 2.538,
     "source": "monosans-http",
     "verified_at": "2026-11-20T05:51:20+00:00"
   },
@@ -2299,19 +2455,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.678,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T05:10:56+00:00"
-  },
-  {
-    "ip": "51.17.99.116",
-    "port": 8049,
-    "protocol": "http",
-    "endpoint": "51.17.99.116:8049",
-    "country": "IL",
-    "region": null,
-    "city": null,
-    "latency": 0.698,
+    "latency": 0.734,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T05:10:56+00:00"
   },
@@ -2323,19 +2467,7 @@
     "country": "ES",
     "region": null,
     "city": null,
-    "latency": 0.505,
-    "source": "monosans-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "18.217.248.118",
-    "port": 34338,
-    "protocol": "http",
-    "endpoint": "18.217.248.118:34338",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.115,
+    "latency": 0.726,
     "source": "monosans-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
   },
@@ -2347,117 +2479,9 @@
     "country": "ID",
     "region": null,
     "city": null,
-    "latency": 1.177,
+    "latency": 1.171,
     "source": "stormsia-http",
     "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 47815,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:47815",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.298,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 39265,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:39265",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.227,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 40919,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:40919",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.21,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 9030,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:9030",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.292,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 56861,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:56861",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.29,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 39407,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:39407",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.29,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "47.129.130.0",
-    "port": 8282,
-    "protocol": "http",
-    "endpoint": "47.129.130.0:8282",
-    "country": "SG",
-    "region": null,
-    "city": null,
-    "latency": 1.242,
-    "source": "stormsia-http",
-    "verified_at": "2026-12-12T23:42:44+00:00"
-  },
-  {
-    "ip": "162.243.224.231",
-    "port": 3129,
-    "protocol": "http",
-    "endpoint": "162.243.224.231:3129",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.146,
-    "source": "monosans-http",
-    "verified_at": "2026-12-13T11:50:23+00:00"
-  },
-  {
-    "ip": "165.227.21.81",
-    "port": 10000,
-    "protocol": "http",
-    "endpoint": "165.227.21.81:10000",
-    "country": "US",
-    "region": null,
-    "city": null,
-    "latency": 0.423,
-    "source": "monosans-http",
-    "verified_at": "2026-12-13T11:50:23+00:00"
   },
   {
     "ip": "13.203.226.116",
@@ -2467,20 +2491,8 @@
     "country": "IN",
     "region": null,
     "city": null,
-    "latency": 1.592,
+    "latency": 2.002,
     "source": "monosans-http",
-    "verified_at": "2026-12-13T11:50:23+00:00"
-  },
-  {
-    "ip": "16.174.124.173",
-    "port": 7223,
-    "protocol": "http",
-    "endpoint": "16.174.124.173:7223",
-    "country": "CA",
-    "region": null,
-    "city": null,
-    "latency": 0.267,
-    "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
   {
@@ -2491,7 +2503,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.673,
+    "latency": 0.722,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
@@ -2503,7 +2515,7 @@
     "country": "IL",
     "region": null,
     "city": null,
-    "latency": 0.681,
+    "latency": 0.745,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
@@ -2515,7 +2527,7 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.333,
+    "latency": 1.436,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
@@ -2527,7 +2539,7 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.341,
+    "latency": 1.479,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
@@ -2539,7 +2551,7 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.342,
+    "latency": 1.595,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
   },
@@ -2551,8 +2563,188 @@
     "country": "HK",
     "region": null,
     "city": null,
-    "latency": 2.333,
+    "latency": 1.596,
     "source": "stormsia-http",
     "verified_at": "2026-12-13T11:50:23+00:00"
+  },
+  {
+    "ip": "109.198.195.178",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "109.198.195.178:3128",
+    "country": "RU",
+    "region": null,
+    "city": null,
+    "latency": 0.8,
+    "source": "monosans-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "158.180.35.21",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "158.180.35.21:8888",
+    "country": "DE",
+    "region": null,
+    "city": null,
+    "latency": 0.477,
+    "source": "monosans-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "103.187.147.106",
+    "port": 3128,
+    "protocol": "http",
+    "endpoint": "103.187.147.106:3128",
+    "country": "ID",
+    "region": null,
+    "city": null,
+    "latency": 1.221,
+    "source": "monosans-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "104.238.176.200",
+    "port": 10808,
+    "protocol": "http",
+    "endpoint": "104.238.176.200:10808",
+    "country": "DE",
+    "region": null,
+    "city": null,
+    "latency": 0.466,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "196.202.91.57",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "196.202.91.57:8080",
+    "country": "EG",
+    "region": null,
+    "city": null,
+    "latency": 2.127,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "157.20.204.105",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "157.20.204.105:8080",
+    "country": "ID",
+    "region": null,
+    "city": null,
+    "latency": 3.697,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "51.85.44.162",
+    "port": 4373,
+    "protocol": "http",
+    "endpoint": "51.85.44.162:4373",
+    "country": "IL",
+    "region": null,
+    "city": null,
+    "latency": 0.711,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "16.28.101.55",
+    "port": 47885,
+    "protocol": "http",
+    "endpoint": "16.28.101.55:47885",
+    "country": "ZA",
+    "region": null,
+    "city": null,
+    "latency": 1.097,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "16.51.53.116",
+    "port": 33378,
+    "protocol": "http",
+    "endpoint": "16.51.53.116:33378",
+    "country": "AU",
+    "region": null,
+    "city": null,
+    "latency": 1.066,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "16.28.101.55",
+    "port": 11972,
+    "protocol": "http",
+    "endpoint": "16.28.101.55:11972",
+    "country": "ZA",
+    "region": null,
+    "city": null,
+    "latency": 1.108,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "16.28.101.55",
+    "port": 57093,
+    "protocol": "http",
+    "endpoint": "16.28.101.55:57093",
+    "country": "ZA",
+    "region": null,
+    "city": null,
+    "latency": 1.101,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "78.12.246.160",
+    "port": 11066,
+    "protocol": "http",
+    "endpoint": "78.12.246.160:11066",
+    "country": "MX",
+    "region": null,
+    "city": null,
+    "latency": 0.321,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "78.12.246.160",
+    "port": 54979,
+    "protocol": "http",
+    "endpoint": "78.12.246.160:54979",
+    "country": "MX",
+    "region": null,
+    "city": null,
+    "latency": 0.312,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "16.51.53.116",
+    "port": 2366,
+    "protocol": "http",
+    "endpoint": "16.51.53.116:2366",
+    "country": "AU",
+    "region": null,
+    "city": null,
+    "latency": 1.081,
+    "source": "stormsia-http",
+    "verified_at": "2026-12-14T03:19:33+00:00"
+  },
+  {
+    "ip": "37.44.209.68",
+    "port": 1080,
+    "protocol": "socks5",
+    "endpoint": "37.44.209.68:1080",
+    "country": "CZ",
+    "region": null,
+    "city": null,
+    "latency": 2.014,
+    "source": "geonode",
+    "verified_at": ""
   }
 ]
