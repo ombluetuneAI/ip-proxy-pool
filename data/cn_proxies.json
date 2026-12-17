@@ -1,15 +1,15 @@
 [
   {
-    "ip": "123.121.123.216",
-    "port": 8888,
+    "ip": "203.86.122.227",
+    "port": 3128,
     "protocol": "http",
-    "endpoint": "123.121.123.216:8888",
+    "endpoint": "203.86.122.227:3128",
     "country": "CN",
     "region": null,
     "city": null,
-    "latency": 1.325,
+    "latency": 0.999,
     "source": "monosans-http",
-    "verified_at": "2026-08-26T22:44:26+00:00"
+    "verified_at": "2026-11-30T20:51:17+00:00"
   },
   {
     "ip": "101.251.204.174",
@@ -22,6 +22,18 @@
     "latency": 1.691,
     "source": "monosans-http",
     "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "123.121.123.216",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "123.121.123.216:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.325,
+    "source": "monosans-http",
+    "verified_at": "2026-08-26T22:44:26+00:00"
   },
   {
     "ip": "47.95.40.67",
@@ -46,18 +58,6 @@
     "latency": 1.141,
     "source": "monosans-http",
     "verified_at": "2026-12-11T09:58:49+00:00"
-  },
-  {
-    "ip": "203.86.122.227",
-    "port": 3128,
-    "protocol": "http",
-    "endpoint": "203.86.122.227:3128",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 0.999,
-    "source": "thespeedx-http",
-    "verified_at": "2026-11-30T20:51:17+00:00"
   },
   {
     "ip": "123.112.214.167",
