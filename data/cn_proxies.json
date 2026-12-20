@@ -24,6 +24,30 @@
     "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
+    "ip": "123.112.214.167",
+    "port": 9000,
+    "protocol": "http",
+    "endpoint": "123.112.214.167:9000",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.515,
+    "source": "thespeedx-http",
+    "verified_at": "2026-09-03T03:07:16+00:00"
+  },
+  {
+    "ip": "58.19.233.15",
+    "port": 1080,
+    "protocol": "socks5",
+    "endpoint": "58.19.233.15:1080",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 4.573,
+    "source": "geonode",
+    "verified_at": ""
+  },
+  {
     "ip": "111.201.101.131",
     "port": 8888,
     "protocol": "http",
@@ -46,18 +70,6 @@
     "latency": 1.084,
     "source": "monosans-http",
     "verified_at": "2026-11-11T22:29:19+00:00"
-  },
-  {
-    "ip": "123.112.214.167",
-    "port": 9000,
-    "protocol": "http",
-    "endpoint": "123.112.214.167:9000",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.515,
-    "source": "thespeedx-http",
-    "verified_at": "2026-09-03T03:07:16+00:00"
   },
   {
     "ip": "115.190.125.129",
@@ -13030,17 +13042,5 @@
     "latency": 1.815,
     "source": "monosans-http",
     "verified_at": "2026-12-18T14:41:54+00:00"
-  },
-  {
-    "ip": "58.19.233.15",
-    "port": 1080,
-    "protocol": "socks5",
-    "endpoint": "58.19.233.15:1080",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 4.573,
-    "source": "geonode",
-    "verified_at": ""
   }
 ]
