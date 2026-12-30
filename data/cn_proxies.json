@@ -1,5 +1,149 @@
 [
   {
+    "ip": "114.249.219.234",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.249.219.234:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.265,
+    "source": "monosans-http",
+    "verified_at": "2026-11-21T21:27:23+00:00"
+  },
+  {
+    "ip": "114.249.231.106",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.249.231.106:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.132,
+    "source": "monosans-http",
+    "verified_at": "2026-11-21T12:08:10+00:00"
+  },
+  {
+    "ip": "114.249.229.106",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.249.229.106:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.683,
+    "source": "monosans-http",
+    "verified_at": "2026-08-29T02:43:07+00:00"
+  },
+  {
+    "ip": "101.251.204.174",
+    "port": 8080,
+    "protocol": "http",
+    "endpoint": "101.251.204.174:8080",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.691,
+    "source": "monosans-http",
+    "verified_at": "2026-08-23T12:37:46+00:00"
+  },
+  {
+    "ip": "114.246.197.183",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.246.197.183:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.369,
+    "source": "monosans-http",
+    "verified_at": "2026-12-22T18:47:27+00:00"
+  },
+  {
+    "ip": "114.246.207.204",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.246.207.204:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 4.695,
+    "source": "monosans-http",
+    "verified_at": "2026-12-25T21:07:08+00:00"
+  },
+  {
+    "ip": "123.119.24.141",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "123.119.24.141:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.645,
+    "source": "monosans-http",
+    "verified_at": "2026-11-21T01:05:53+00:00"
+  },
+  {
+    "ip": "114.246.203.155",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.246.203.155:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.628,
+    "source": "monosans-http",
+    "verified_at": "2026-12-23T00:10:24+00:00"
+  },
+  {
+    "ip": "114.245.53.106",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.245.53.106:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 2.404,
+    "source": "monosans-http",
+    "verified_at": "2026-12-26T19:56:19+00:00"
+  },
+  {
+    "ip": "114.246.194.159",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "114.246.194.159:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.107,
+    "source": "monosans-http",
+    "verified_at": "2026-11-18T16:57:08+00:00"
+  },
+  {
+    "ip": "182.18.83.37",
+    "port": 7890,
+    "protocol": "http",
+    "endpoint": "182.18.83.37:7890",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 3.623,
+    "source": "thespeedx-http",
+    "verified_at": "2026-10-21T23:01:38+00:00"
+  },
+  {
+    "ip": "123.121.102.111",
+    "port": 8888,
+    "protocol": "http",
+    "endpoint": "123.121.102.111:8888",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 1.252,
+    "source": "thespeedx-http",
+    "verified_at": "2026-12-23T00:10:24+00:00"
+  },
+  {
     "ip": "114.246.200.186",
     "port": 8888,
     "protocol": "http",
@@ -22,18 +166,6 @@
     "latency": 1.373,
     "source": "monosans-http",
     "verified_at": "2026-12-22T18:47:27+00:00"
-  },
-  {
-    "ip": "101.251.204.174",
-    "port": 8080,
-    "protocol": "http",
-    "endpoint": "101.251.204.174:8080",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.691,
-    "source": "monosans-http",
-    "verified_at": "2026-08-23T12:37:46+00:00"
   },
   {
     "ip": "114.245.48.177",
@@ -82,18 +214,6 @@
     "latency": 1.604,
     "source": "monosans-http",
     "verified_at": "2026-12-26T19:56:19+00:00"
-  },
-  {
-    "ip": "114.246.194.159",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.246.194.159:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.107,
-    "source": "monosans-http",
-    "verified_at": "2026-11-18T16:57:08+00:00"
   },
   {
     "ip": "114.244.211.247",
@@ -156,18 +276,6 @@
     "verified_at": "2026-12-22T18:47:27+00:00"
   },
   {
-    "ip": "123.121.102.111",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "123.121.102.111:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.252,
-    "source": "monosans-http",
-    "verified_at": "2026-12-23T00:10:24+00:00"
-  },
-  {
     "ip": "114.246.192.151",
     "port": 8888,
     "protocol": "http",
@@ -188,18 +296,6 @@
     "region": null,
     "city": null,
     "latency": 1.364,
-    "source": "monosans-http",
-    "verified_at": "2026-12-23T00:10:24+00:00"
-  },
-  {
-    "ip": "114.246.203.155",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.246.203.155:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.628,
     "source": "monosans-http",
     "verified_at": "2026-12-23T00:10:24+00:00"
   },
@@ -264,18 +360,6 @@
     "verified_at": ""
   },
   {
-    "ip": "114.245.53.106",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.245.53.106:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 2.404,
-    "source": "monosans-http",
-    "verified_at": "2026-12-26T19:56:19+00:00"
-  },
-  {
     "ip": "114.246.202.251",
     "port": 8888,
     "protocol": "http",
@@ -310,30 +394,6 @@
     "latency": 1.335,
     "source": "monosans-http",
     "verified_at": "2026-12-25T21:07:08+00:00"
-  },
-  {
-    "ip": "182.18.83.37",
-    "port": 7890,
-    "protocol": "http",
-    "endpoint": "182.18.83.37:7890",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 3.623,
-    "source": "thespeedx-http",
-    "verified_at": "2026-10-21T23:01:38+00:00"
-  },
-  {
-    "ip": "114.246.197.183",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.246.197.183:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.369,
-    "source": "monosans-http",
-    "verified_at": "2026-12-22T18:47:27+00:00"
   },
   {
     "ip": "114.246.192.139",
@@ -586,18 +646,6 @@
     "latency": 1.282,
     "source": "monosans-http",
     "verified_at": "2026-12-25T15:28:57+00:00"
-  },
-  {
-    "ip": "114.246.207.204",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.246.207.204:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 4.695,
-    "source": "monosans-http",
-    "verified_at": "2026-12-25T21:07:08+00:00"
   },
   {
     "ip": "123.121.108.74",
@@ -1392,18 +1440,6 @@
     "verified_at": "2026-11-23T05:55:44+00:00"
   },
   {
-    "ip": "114.249.231.106",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.249.231.106:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.132,
-    "source": "monosans-http",
-    "verified_at": "2026-11-21T12:08:10+00:00"
-  },
-  {
     "ip": "114.249.226.144",
     "port": 8888,
     "protocol": "http",
@@ -2158,18 +2194,6 @@
     "latency": 1.821,
     "source": "monosans-http",
     "verified_at": "2026-11-29T12:57:37+00:00"
-  },
-  {
-    "ip": "114.249.219.234",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.249.219.234:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.265,
-    "source": "monosans-http",
-    "verified_at": "2026-11-21T21:27:23+00:00"
   },
   {
     "ip": "123.121.135.227",
@@ -3754,18 +3778,6 @@
     "latency": 3.86,
     "source": "monosans-http",
     "verified_at": "2026-11-21T12:08:10+00:00"
-  },
-  {
-    "ip": "123.119.24.141",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "123.119.24.141:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.645,
-    "source": "monosans-http",
-    "verified_at": "2026-11-21T01:05:53+00:00"
   },
   {
     "ip": "114.246.202.200",
@@ -9504,18 +9516,6 @@
     "verified_at": ""
   },
   {
-    "ip": "114.249.229.106",
-    "port": 8888,
-    "protocol": "http",
-    "endpoint": "114.249.229.106:8888",
-    "country": "CN",
-    "region": null,
-    "city": null,
-    "latency": 1.683,
-    "source": "monosans-http",
-    "verified_at": "2026-08-29T02:43:07+00:00"
-  },
-  {
     "ip": "123.121.104.115",
     "port": 8888,
     "protocol": "http",
@@ -13930,5 +13930,17 @@
     "latency": 1.542,
     "source": "monosans-http",
     "verified_at": "2026-12-30T05:04:40+00:00"
+  },
+  {
+    "ip": "123.139.36.68",
+    "port": 8118,
+    "protocol": "http",
+    "endpoint": "123.139.36.68:8118",
+    "country": "CN",
+    "region": null,
+    "city": null,
+    "latency": 2.36,
+    "source": "monosans-http",
+    "verified_at": "2026-12-30T15:46:55+00:00"
   }
 ]
